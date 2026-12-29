@@ -1,2 +1,21 @@
-# Mathematics-of-Generative-AI-Book
-Living textbook and computational notebooks
+# Mathematics of Generative AI
+
+**Michael (Misha) Chertkov · University of Arizona**
+
+This repository is home to the **living version** of *Mathematics of Generative AI* and its companion Jupyter notebooks. I update the text and examples as I receive feedback from readers, including students who use the book in class.
+
+## Read the book
+
+- **World Scientific edition.** For the published book and its bibliographic information, see [World Scientific, DOI 10.1142/14943](https://doi.org/10.1142/14943). The book went to press in December 2026.
+- **Living edition.** [Open the author’s PDF](./MathGenAIBook-production01_23_26.pdf) (January 23, 2026 snapshot). This snapshot predates the final publisher corrections. Page numbers and some examples may differ between editions.
+- **Companion code.** [Browse the notebooks](./notebook/). Choose an example from the text, run its notebook from a fresh kernel, and compare the output with the corresponding figure. Try changing one parameter and predicting the effect before you run it again.
+
+## Corrections and experiments
+
+[Open an issue](https://github.com/mchertkov/Mathematics-of-Generative-AI-Book/issues/new) to flag an error, suggest a clearer explanation, or share a small reproducible experiment. Please include the edition or PDF date, chapter and section, and the relevant equation, figure, or notebook. For a computational result, include the steps you ran, what you expected, and what you observed.
+
+Students should use their course submission system for assessed work. GitHub issues are public. Please leave out private information and unpublished assignments.
+
+## Citing a version
+
+For the published edition, cite Michael (Misha) Chertkov, *Mathematics of Generative AI*, World Scientific, [doi:10.1142/14943](https://doi.org/10.1142/14943). For a result that depends on the living text or code, also record the PDF date or link to the [specific Git commit](https://github.com/mchertkov/Mathematics-of-Generative-AI-Book/commits/main/) you used.
