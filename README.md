@@ -7,14 +7,14 @@ This repository is home to the **living version** of *Mathematics of Generative 
 ## Read the book
 
 - **World Scientific edition.** For the published book and its bibliographic information, see [World Scientific, DOI 10.1142/14943](https://doi.org/10.1142/14943). The book went to press in December 2026.
-- **Living edition.** [Open the author’s PDF](./MathGenAIBook-production01_23_26.pdf) (January 23, 2026 snapshot). This snapshot predates the final publisher corrections. Page numbers and some examples may differ between editions.
+- **Living edition · December 29, 2026.** [Read the author’s 350-page PDF](./MathGenAI-LivingBook.pdf) or [download a copy](https://github.com/mchertkov/Mathematics-of-Generative-AI-Book/raw/refs/heads/main/MathGenAI-LivingBook.pdf). The living edition incorporates corrections from the World Scientific proof and updates the figures and examples. Its pagination differs from the published edition.
 - **Companion code.** [Browse the notebooks](./notebook/). Choose an example from the text, run its notebook from a fresh kernel, and compare the output with the corresponding figure. Try changing one parameter and predicting the effect before you run it again.
 
 ## A correction to try in Chapter 2
 
 In Figures 2.12–2.13, changing the angular speed of a planar rotation still gives commuting generators. Each is a scalar multiple of the same matrix. The integrated rotation is exact. Forward Euler introduces the small outward drift.
 
-[Run the corrected notebook](./notebook/chapter2/ODEs/timeordered.ipynb) and halve the time step. How does the endpoint error change? Then try reversing the order of two shears. This example updates the explanation in the January PDF.
+[Run the corrected notebook](./notebook/chapter2/ODEs/timeordered.ipynb) and halve the time step. How does the endpoint error change? Then try reversing the order of two shears. The December living edition includes the corrected explanation and plots. For comparison, the [January 23, 2026 snapshot](./MathGenAIBook-production01_23_26.pdf) contains the earlier example.
 
 ## Corrections and experiments
 
